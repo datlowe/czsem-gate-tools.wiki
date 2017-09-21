@@ -2,7 +2,7 @@
 
 ### TODO
 
-* Save AVG
+* Save SVG
 * Zoom popup
 * Optional nodes decoration
 * Scroll by mouse wheel

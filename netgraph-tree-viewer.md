@@ -3,7 +3,6 @@
 ### TODO
 
 * Save SVG
-* Zoom popup
 * Optional nodes decoration
 * Query results: handle empty, select empty on init, 
 * Query designer: fill attributes from doc

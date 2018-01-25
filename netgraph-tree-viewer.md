@@ -3,7 +3,7 @@
 ### Features
 
 * Dependency tree viewer
-* Configurable tree model
+* Configurable tree model + external PR config option
 * Tree query - query designer & results browser
 * Zoom
 * Save to SVG file

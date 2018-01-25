@@ -2,8 +2,9 @@
 
 ### Features
 
-* Tree query
+* Dependency tree viewer
 * Configurable tree model
+* Tree query - query designer & results browser
 * Zoom
 * Save to SVG file
 

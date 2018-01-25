@@ -12,7 +12,6 @@
 ### TODO
 
 * Optional nodes decoration
-* Query results: handle empty, select empty on init, 
 * Query designer: fill attributes from doc
 * Query designer: optional eval selection
 * Query designer: handle syntax error

@@ -1,8 +1,15 @@
 [[images/netgraph_img1.png]]
 
+### Features
+
+* Tree query
+* Configurable tree model
+* Zoom
+* Save to SVG file
+
+
 ### TODO
 
-* Save SVG
 * Optional nodes decoration
 * Query results: handle empty, select empty on init, 
 * Query designer: fill attributes from doc

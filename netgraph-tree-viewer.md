@@ -15,5 +15,6 @@
 * Query results: handle empty, select empty on init, 
 * Query designer: fill attributes from doc
 * Query designer: optional eval selection
+* Query designer: handle syntax error
 * Sentences, T-Nodes: get contained dependencies
 * Viewer: guide to find other features present in other nodes ("Lucka issue")

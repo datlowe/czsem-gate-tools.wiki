@@ -17,3 +17,4 @@
 * Query designer: handle syntax error
 * Sentences, T-Nodes: get contained dependencies
 * Viewer: guide to find other features present in other nodes ("Lucka issue")
+* Viewer: arrow ends for non-tree links

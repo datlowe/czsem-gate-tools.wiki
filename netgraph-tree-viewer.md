@@ -11,7 +11,7 @@
 
 ### TODO
 
-* Optional nodes decoration
+* **Optional and forbidden** nodes decoration
 * Query designer: fill attributes from doc
 * Query designer: optional eval selection
 * Query designer: handle syntax error
